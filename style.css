@@ -274,3 +274,49 @@ button:hover {
         font-size: 12px;
     }
 }
+
+/* GALERI FOTO */
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.photo-card {
+    background: rgba(255,255,255,0.12);
+    padding: 12px;
+    border-radius: 18px;
+    width: 260px;
+    box-sizing: border-box;
+}
+
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-card p {
+    color: white;
+    margin-top: 12px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photo-card {
+        width: 90%;
+        max-width: 320px;
+    }
+}
