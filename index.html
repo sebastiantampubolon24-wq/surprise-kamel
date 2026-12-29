@@ -1,47 +1,164 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Kamel 💙</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
 
-<!-- HALAMAN FOTO -->
-<section id="memories" class="page">
+<body>
 
-    <p class="small">MOMENTS TO REMEMBER</p>
+    <!-- MUSIK -->
+    <audio id="birthdayMusic" loop preload="auto">
+        <source src="./birthday.mp3" type="audio/mpeg">
+    </audio>
 
-    <h1>Our Memories 📸</h1>
-
-    <p>Every picture holds a beautiful memory 💙</p>
-
-    <div class="gallery">
-
-        <div class="photo-card">
-            <img
-                src="https://sebastiantampubolon24-wq.github.io/surprise-kamel/foto1.jpeg"
-                alt="Kenangan pertama"
-                onerror="this.alt='Foto pertama gagal dimuat'; this.style.display='none';"
-            >
-            <p>Our Beginning 💙</p>
-        </div>
-
-        <div class="photo-card">
-            <img
-                src="https://sebastiantampubolon24-wq.github.io/surprise-kamel/foto2.jpeg"
-                alt="Kenangan kedua"
-                onerror="this.alt='Foto kedua gagal dimuat'; this.style.display='none';"
-            >
-            <p>Favorite Moments ✨</p>
-        </div>
-
-        <div class="photo-card">
-            <img
-                src="https://sebastiantampubolon24-wq.github.io/surprise-kamel/foto3.jpeg"
-                alt="Kenangan ketiga"
-                onerror="this.alt='Foto ketiga gagal dimuat'; this.style.display='none';"
-            >
-            <p>More Memories to Come ♡</p>
-        </div>
-
-    </div>
-
-    <button onclick="openPage('final')">
-        One Last Surprise →
+    <button id="musicButton" onclick="toggleMusic()">
+        🎵 Play Music
     </button>
 
-</section>
+    <!-- PEMBUKA -->
+    <section id="welcome" class="page active">
+        <div class="content">
+            <div class="decoration">✦</div>
+            <p class="subtitle">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+            <h1>Hello, Kamel <span>💙</span></h1>
+            <p class="description">
+                Today is not just an ordinary day.
+                Today is all about you.
+            </p>
+            <button class="main-button" onclick="openPage('letter')">
+                Open Your Surprise →
+            </button>
+        </div>
+    </section>
+
+    <!-- SURAT -->
+    <section id="letter" class="page">
+        <div class="content">
+            <p class="subtitle">A LITTLE MESSAGE FOR YOU</p>
+            <h1>Something For You</h1>
+
+            <div class="envelope" onclick="openLetter()">💌</div>
+            <p id="letterHint">Tap the envelope to open your letter</p>
+
+            <div id="letterContent" class="letter-content">
+                <h2>Dear Kamel, 💙</h2>
+
+                <p>
+                    Happy birthday to someone who deserves
+                    all the beautiful things in this world.
+                </p>
+
+                <p>
+                    Thank you for being part of so many
+                    wonderful memories. I hope this new
+                    chapter brings you happiness, success,
+                    and countless reasons to smile.
+                </p>
+
+                <p>
+                    May all your wishes come true.
+                    Keep being the wonderful person you are.
+                </p>
+
+                <p class="signature">With best wishes 💙</p>
+            </div>
+
+            <button class="main-button" onclick="openPage('message')">
+                Continue →
+            </button>
+        </div>
+    </section>
+
+    <!-- UCAPAN -->
+    <section id="message" class="page">
+        <div class="content">
+            <p class="subtitle">YOUR SPECIAL DAY</p>
+            <div class="birthday-icon">🎂</div>
+
+            <h1>Happy Birthday!</h1>
+            <h2 class="blue-text">Kamel 💙</h2>
+
+            <p class="description">
+                May your life be filled with happiness,
+                beautiful moments, good health, and
+                wonderful opportunities.
+            </p>
+
+            <p class="description">
+                Never stop dreaming and keep shining!
+            </p>
+
+            <button class="main-button" onclick="openPage('memories')">
+                Our Memories →
+            </button>
+        </div>
+    </section>
+
+    <!-- GALERI FOTO -->
+    <section id="memories" class="page">
+        <div class="content gallery-content">
+            <p class="subtitle">MOMENTS TO REMEMBER</p>
+            <h1>Our Memories 📸</h1>
+
+            <p class="description">
+                Every picture holds a beautiful memory.
+            </p>
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="./foto1.jpeg" alt="Kenangan pertama">
+                    <p>Our Beginning 💙</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="./foto2.jpeg" alt="Kenangan kedua">
+                    <p>Favorite Moments ✨</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="./foto3.jpeg" alt="Kenangan ketiga">
+                    <p>Beautiful Memories ♡</p>
+                </div>
+
+            </div>
+
+            <button class="main-button" onclick="openPage('final')">
+                One Last Surprise →
+            </button>
+        </div>
+    </section>
+
+    <!-- HALAMAN TERAKHIR -->
+    <section id="final" class="page">
+        <div class="content">
+            <p class="subtitle">A WISH JUST FOR YOU</p>
+
+            <div class="birthday-icon">🎂</div>
+            <h1>Make a Wish!</h1>
+
+            <p class="description">
+                May this year be your most beautiful
+                chapter yet.
+            </p>
+
+            <button class="main-button" onclick="celebrate()">
+                Celebrate! 🎉
+            </button>
+
+            <h2 id="finalMessage"></h2>
+
+            <button class="back-button" onclick="openPage('welcome')">
+                ↶ Back to Beginning
+            </button>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
