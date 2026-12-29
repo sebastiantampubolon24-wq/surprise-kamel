@@ -1,218 +1,55 @@
 
-/* =========================
-   DASAR WEBSITE
-========================= */
-
+/* DASAR WEBSITE */
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     min-height: 100vh;
-    font-family: 'Georgia', serif;
-    background: linear-gradient(
-        135deg,
-        #0c1e3d,
-        #244f83,
-        #a8d8f0
-    );
+    font-family: 'Segoe UI', Arial, sans-serif;
     color: white;
+    background: #071a36;
     overflow-x: hidden;
 }
 
-.container {
-    width: 100%;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 20px;
-}
-
-/* =========================
-   HALAMAN
-========================= */
-
+/* HALAMAN */
 .page {
     display: none;
+    min-height: 100vh;
     width: 100%;
-    max-width: 850px;
-    min-height: 75vh;
-    flex-direction: column;
-    justify-content: center;
+    padding: 80px 20px 40px;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    gap: 22px;
-    padding: 35px 20px;
-    animation: appear 0.8s ease;
+    background: linear-gradient(
+        135deg,
+        #071a36,
+        #123b70,
+        #24598a
+    );
+    animation: fadeIn 0.8s ease;
 }
 
 .page.active {
     display: flex;
 }
 
-.small {
-    font-size: 13px;
-    letter-spacing: 4px;
-    color: #d8efff;
-}
-
-h1 {
-    font-size: clamp(32px, 6vw, 55px);
-    color: #ffffff;
-}
-
-h2 {
-    color: #d8efff;
-    font-size: 28px;
-}
-
-p {
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-/* =========================
-   TOMBOL
-========================= */
-
-button {
-    background: #d8efff;
-    color: #16365c;
-    border: none;
-    padding: 14px 25px;
-    border-radius: 30px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: white;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-}
-
-/* =========================
-   AMPLOP SURAT
-========================= */
-
-.envelope {
-    font-size: 110px;
-    cursor: pointer;
-    transition: transform 0.4s ease;
-}
-
-.envelope:hover {
-    transform: scale(1.15) rotate(5deg);
-}
-
-.letter-content {
-    display: none;
+.content {
     width: 100%;
-    max-width: 550px;
-    background: rgba(255,255,255,0.15);
-    border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 20px;
-    padding: 25px;
-    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
 }
 
-.letter-content.show {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-}
-
-/* =========================
-   GALERI FOTO
-========================= */
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    width: 100%;
-    margin: 15px 0;
-}
-
-.photo-card {
-    background: #f5faff;
-    padding: 10px 10px 5px;
-    border-radius: 8px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
-    transform: rotate(-2deg);
-    transition: 0.3s;
-}
-
-.photo-card:nth-child(2) {
-    transform: rotate(2deg);
-}
-
-.photo-card:hover {
-    transform: rotate(0deg) scale(1.04);
-}
-
-.photo-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 3px;
-}
-
-.photo-card p {
-    color: #244f83;
-    font-size: 13px;
-    font-weight: bold;
-    padding: 8px 2px;
-}
-
-/* =========================
-   KUE ULANG TAHUN
-========================= */
-
-.cake {
-    font-size: 110px;
-    animation: bounce 2s infinite;
-}
-
-#finalMessage {
-    color: #d8efff;
-    font-size: 20px;
-    font-weight: bold;
-}
-
-/* =========================
-   TOMBOL MUSIK
-========================= */
-
-#musicButton {
-    position: fixed;
-    top: 20px;
-    right: 20px;
-    z-index: 1000;
-    background: #d8efff;
-    color: #16365c;
-    border: none;
-    padding: 12px 18px;
-    border-radius: 30px;
-    cursor: pointer;
-    font-weight: bold;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-}
-
-/* =========================
-   ANIMASI
-========================= */
-
-@keyframes appear {
+@keyframes fadeIn {
     from {
         opacity: 0;
-        transform: translateY(20px);
+        transform: translateY(15px);
     }
     to {
         opacity: 1;
@@ -220,79 +57,148 @@ button:hover {
     }
 }
 
-@keyframes bounce {
-    0%, 100% {
-        transform: translateY(0);
-    }
-    50% {
-        transform: translateY(-12px);
-    }
+/* TEKS */
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #a9d5ff;
+    margin-bottom: 22px;
 }
 
-/* =========================
-   RESPONSIVE UNTUK HP
-========================= */
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    margin-bottom: 20px;
+    color: white;
+}
 
-@media (max-width: 600px) {
+h2 {
+    margin: 15px 0;
+}
 
-    .container {
-        padding: 65px 15px 25px;
-    }
+.description {
+    max-width: 580px;
+    margin: 15px auto;
+    line-height: 1.9;
+    color: #dceaff;
+    font-size: 16px;
+}
 
-    .page {
-        min-height: 80vh;
-        padding: 20px 10px;
-        gap: 18px;
-    }
+.blue-text {
+    color: #8bcaff;
+}
 
-    h1 {
-        font-size: 34px;
-    }
+.decoration {
+    color: #a9d5ff;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
 
-    p {
-        font-size: 16px;
-    }
+/* TOMBOL */
+button {
+    font-family: inherit;
+}
 
-    .gallery {
-        grid-template-columns: 1fr;
-        max-width: 320px;
-    }
+.main-button {
+    background: linear-gradient(135deg, #65a9e8, #367fc2);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 30px;
+    padding: 14px 28px;
+    margin-top: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
 
-    .photo-card img {
-        height: 220px;
-    }
+.main-button:hover {
+    transform: translateY(-3px);
+    background: #78b9f5;
+}
 
-    .envelope,
-    .cake {
-        font-size: 85px;
-    }
+/* TOMBOL MUSIK */
+#musicButton {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 1000;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(9, 35, 70, 0.9);
+    color: white;
+    padding: 11px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
 
-    #musicButton {
-        top: 10px;
-        right: 10px;
-        padding: 10px 14px;
-        font-size: 12px;
-    }
+/* SURAT */
+.envelope {
+    font-size: 90px;
+    margin: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: scale(1.12);
+}
+
+#letterHint {
+    color: #c8e4ff;
+    font-size: 13px;
+}
+
+.letter-content {
+    display: none;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.9;
+    animation: fadeIn 0.7s ease;
+}
+
+.letter-content.show {
+    display: block;
+}
+
+.letter-content p {
+    margin: 15px 0;
+    color: #e5f1ff;
+}
+
+.signature {
+    text-align: right;
+    color: #a9d5ff !important;
+}
+
+/* ULANG TAHUN */
+.birthday-icon {
+    font-size: 90px;
+    margin: 20px;
 }
 
 /* GALERI FOTO */
 .gallery {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     width: 100%;
-    max-width: 1000px;
-    margin: 30px auto;
+    margin: 35px auto;
 }
 
 .photo-card {
-    background: rgba(255,255,255,0.12);
     padding: 12px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
     border-radius: 18px;
-    width: 260px;
-    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-7px);
 }
 
 .photo-card img {
@@ -305,18 +211,59 @@ button:hover {
 
 .photo-card p {
     color: white;
-    margin-top: 12px;
-    text-align: center;
+    margin-top: 14px;
+    font-size: 14px;
 }
 
-@media (max-width: 600px) {
-    .gallery {
-        flex-direction: column;
-        align-items: center;
+/* TOMBOL KEMBALI */
+.back-button {
+    display: block;
+    margin: 25px auto;
+    background: transparent;
+    border: 1px solid #8bcaff;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* PESAN AKHIR */
+#finalMessage {
+    color: #a9d5ff;
+    margin-top: 25px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 700px) {
+
+    .page {
+        padding: 85px 18px 35px;
     }
 
-    .photo-card {
-        width: 90%;
-        max-width: 320px;
+    h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+    }
+
+    .photo-card img {
+        height: 300px;
+    }
+
+    .letter-content {
+        padding: 22px;
+    }
+
+    #musicButton {
+        top: 12px;
+        right: 12px;
+        font-size: 12px;
     }
 }
