@@ -1,62 +1,82 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Happy Birthday Kamel 💙</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
 
-    <!-- Musik -->
+    <!-- MUSIK -->
     <audio id="birthdayMusic" loop preload="auto">
-        <source src="music/birthday.mp3" type="audio/mpeg">
+        <source src="./birthday.mp3" type="audio/mpeg">
     </audio>
 
-    <!-- Tombol Musik -->
+    <!-- TOMBOL MUSIK -->
     <button id="musicButton" onclick="toggleMusic()">
         🎵 Play Music
     </button>
 
-    <!-- Halaman Pembuka -->
+    <!-- HALAMAN PEMBUKA -->
     <section id="welcome" class="page active">
+
         <p class="small">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+
         <h1>Hello, Kamel 💙</h1>
+
         <p>Today is all about you.</p>
+
         <button onclick="openPage('letter')">
             Open Your Surprise →
         </button>
+
     </section>
 
-    <!-- Halaman Surat -->
+    <!-- HALAMAN SURAT -->
     <section id="letter" class="page">
+
         <p class="small">A LITTLE MESSAGE FOR YOU</p>
+
         <h1>Something For You 💙</h1>
 
         <div class="envelope" onclick="openLetter()">💌</div>
+
         <p id="letterHint">Tap the envelope to open your letter</p>
 
         <div id="letterContent" class="letter-content">
+
             <h2>Dear Kamel, 💙</h2>
+
             <p>
                 There are many things I want to tell you,
                 but today I just want to remind you
                 how special this day is.
             </p>
+
             <button onclick="openPage('message')">
                 Read My Birthday Wish →
             </button>
+
         </div>
+
     </section>
 
-    <!-- Halaman Ucapan -->
+    <!-- HALAMAN UCAPAN -->
     <section id="message" class="page">
+
         <p class="small">YOUR SPECIAL DAY</p>
+
         <h1>Happy Birthday! 🎂</h1>
 
         <p>
             Happy birthday, Kamel! 💙
+
             May your days always be filled with happiness,
             beautiful moments, and wonderful memories.
         </p>
@@ -64,38 +84,46 @@
         <button onclick="openPage('memories')">
             Our Memories →
         </button>
+
     </section>
 
-    <!-- Halaman Foto -->
+    <!-- HALAMAN FOTO -->
     <section id="memories" class="page">
+
         <p class="small">MOMENTS TO REMEMBER</p>
+
         <h1>Our Memories 📸</h1>
 
         <div class="gallery">
+
             <div class="photo-card">
-                <img src="images/foto1.jpeg" alt="Kenangan pertama">
+                <img src="./foto1.jpeg" alt="Kenangan pertama">
                 <p>Our Beginning 💙</p>
             </div>
 
             <div class="photo-card">
-                <img src="images/foto2.jpeg" alt="Kenangan kedua">
+                <img src="./foto2.jpeg" alt="Kenangan kedua">
                 <p>Favorite Moments ✨</p>
             </div>
 
             <div class="photo-card">
-                <img src="images/foto3.jpeg" alt="Kenangan ketiga">
+                <img src="./foto3.jpeg" alt="Kenangan ketiga">
                 <p>More Memories to Come ♡</p>
             </div>
+
         </div>
 
         <button onclick="openPage('final')">
             One Last Surprise →
         </button>
+
     </section>
 
-    <!-- Halaman Terakhir -->
+    <!-- HALAMAN TERAKHIR -->
     <section id="final" class="page">
+
         <p class="small">A WISH JUST FOR YOU</p>
+
         <h1>Make a Wish! ✨</h1>
 
         <div class="cake">🎂</div>
@@ -105,8 +133,11 @@
         </button>
 
         <p id="finalMessage"></p>
+
     </section>
 
-    <script src="script.js"></script>
+    <!-- JAVASCRIPT -->
+    <script src="./script.js"></script>
+
 </body>
 </html>
